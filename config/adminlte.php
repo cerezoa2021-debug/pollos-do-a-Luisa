@@ -323,13 +323,25 @@ return [
         [
             'text' => 'Empleados',
             'url' => 'empleados',
-            'icon' => 'far fa-fw fa-user',
-            'label_color' => 'success',
+            'icon' => 'fas fa-users',
         ],
+
         [
             'text' => 'Turnos',
             'url' => 'turnos',
-            'icon' => 'fas fa-fw fa-time',
+            'icon' => 'fas fa-clock',
+        ],
+
+        [
+            'text' => 'Inventarios',
+            'url' => 'inventarios',
+            'icon' => 'fas fa-boxes',
+        ],
+
+        [
+            'text' => 'Detalle Pedidos',
+            'url' => 'detalle_pedidos',
+            'icon' => 'fas fa-receipt',
         ],
     ],
 
